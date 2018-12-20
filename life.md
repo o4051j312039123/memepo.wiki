@@ -3,6 +3,9 @@ Welcome to the memepo wiki!
 
 [ahahaaodohadoadhaodh](https://github.com/o4051j312039123/memepo/wiki/lol-ha)
 
+[ahahaaodohadoadhaodh](lol-ha)
+
+
 **This thing sucks**
 
 # Idk
