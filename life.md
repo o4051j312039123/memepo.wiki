@@ -1,6 +1,8 @@
 Welcome to the memepo wiki!
 * Yeah lol
+
 [ahahaaodohadoadhaodh](https://github.com/o4051j312039123/memepo/wiki/lol-ha)
+
 **This thing sucks**
 
 # Idk
